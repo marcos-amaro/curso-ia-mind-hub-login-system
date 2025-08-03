@@ -1,0 +1,54 @@
+# Base de datos SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de build
+dist/
+build/
+.svelte-kit/
+
+# Archivos de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Archivos de cache
+.cache/
+.parcel-cache/
+
+# Archivos de capturas de pantalla temporales
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg 
